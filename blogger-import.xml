@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-11-29T17:00:45+00:00</updated>
+  <updated>2026-11-29T17:03:15+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -15344,6 +15344,37 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000477"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000477"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/11/russia-says-1017-ukrainian-drones-downed-second-night.html" title="Moscow says it downed 1,017 Ukrainian drones overnight, the second night in a row over 1,000"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000478</id>
+    <published>2026-11-29T17:03:15+00:00</published>
+    <updated>2026-11-29T17:03:15+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Students"/>
+    <title type="text">College Board confirms AI-assisted breach of student account systems</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/college-board-ai-assisted-cyberattack-exposes-student-data.webp" alt="College Board confirms AI-assisted breach of student account systems" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Illustration — not a photograph&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Illustration — not a photograph.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;The College Board, the nonprofit that runs the SAT and Advanced Placement exams, confirmed on Friday that hackers broke into the systems students use to create accounts and apply for financial aid, in an attack it believes was carried out with the help of artificial intelligence.&lt;/p&gt;
+&lt;p&gt;"College Board has identified unauthorized activity affecting certain user accounts and College Board products," the organization said in a statement on Friday, November 27. The intrusion reached "the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid," it said.&lt;/p&gt;
+&lt;p&gt;The attackers were able to see basic account information — names and email addresses — for what the organization described as a subset of users, and in some cases they were able to start password resets for those accounts. The College Board said it took immediate action, strengthened its security precautions, and has seen no evidence that test scores or exam content were improperly accessed.&lt;/p&gt;
+&lt;p&gt;The first signs of trouble came on Thanksgiving Day, when students began receiving notices that their College Board passwords had been changed without their knowledge. The organization confirmed the breach the following day.&lt;/p&gt;
+&lt;p&gt;What sets the attack apart is how the College Board believes it was done. A spokesperson told NPR that the incident has "the markings of being facilitated by ARTEX," an open-source AI tool. The FBI warned earlier this month that ARTEX has been used since August in attacks on several companies and government agencies. The tool contains no AI model of its own; it connects to outside models and can run intrusions step by step on its own.&lt;/p&gt;
+&lt;p&gt;The breach landed in the middle of college application season, when high school seniors are submitting personal and financial information through the College Board's website. The CSS Profile is the form hundreds of colleges and scholarship programs use to award their own institutional aid, and the records behind it often include details about family income and taxes. As of Sunday morning, the form was still disabled. Families pay $25 to send it to a first school and $16 for each additional one.&lt;/p&gt;
+&lt;p&gt;The College Board has not said how many accounts were affected, describing it only as a small subset of its millions of users, and it has not said when its services will fully return. "We will let users know when these services can be safely restored," the statement said. No hacking group has claimed responsibility, and the organization said no threat actor has contacted it.&lt;/p&gt;
+&lt;p&gt;The attack is one of a string of cyber intrusions around the world in recent weeks, including breaches of the U.S. Air Force's main cloud computing platform, world soccer's governing body FIFA, and dozens of commercial shipping vessels. Security researchers say AI-assisted attacks are arriving faster and at greater scale than the manual intrusions of a few years ago — and the College Board breach, hitting the systems millions of students rely on to reach college, shows what is at stake when they succeed.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.kdlg.org/as-heard-on-npr/2026-11-29/college-board-says-hackers-likely-used-ai-to-access-student-accounts"&gt;NPR&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/"&gt;Reuters&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000478/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/11/college-board-ai-assisted-cyberattack-exposes-student-data.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000478"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000478"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/11/college-board-ai-assisted-cyberattack-exposes-student-data.html" title="College Board confirms AI-assisted breach of student account systems"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

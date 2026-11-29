@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-11-29T05:01:30+00:00</updated>
+  <updated>2026-11-29T06:02:31+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -15000,6 +15000,37 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000466"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000466"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/11/google-halts-belgian-ai-data-centre-construction.html" title="Google halts work on Belgian AI data centre after authorities call the build illegal"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000467</id>
+    <published>2026-11-29T06:02:31+00:00</published>
+    <updated>2026-11-29T06:02:31+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Microsoft warns of AI-powered 'attack factories' as vulnerability reports surge ninefold</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge.webp" alt="Microsoft warns of AI-powered 'attack factories' as vulnerability reports surge ninefold" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Illustration — not a photograph&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Microsoft has warned that artificial intelligence has turned hacking into something resembling factory production, with reports of software vulnerabilities surging ninefold since March as attackers use AI to work faster and at lower cost.&lt;/p&gt;
+&lt;p&gt;David Weston, Microsoft's corporate vice president of AI security, said in an interview with Ynet that advanced AI models are acting as a "force multiplier" for hacking groups, letting them build automated "attack factories" that operate at extraordinary speed. Since March, when advanced capabilities began appearing in frontier AI models, the average number of vulnerability reports submitted to the Microsoft Security Response Center has risen ninefold.&lt;/p&gt;
+&lt;p&gt;Weston said the number of vulnerabilities being discovered today is five to nine times higher than at the start of the year, with similar trends recorded at Apple and Google, and he does not expect the trend to change in the short term. "We've crossed a tipping point, and attackers are now moving much faster with the help of AI technologies," he said.&lt;/p&gt;
+&lt;p&gt;Microsoft's own experience illustrates the shift. An internal vulnerability-discovery tool called MDASH, which coordinates hundreds of AI agents to hunt for flaws, found in one or two months a number of vulnerabilities equal to about 66 percent of everything the company identified last year. The flaws included weaknesses in core Windows networking components that Weston said would have cost hundreds of thousands of dollars to find through bug bounty programmes.&lt;/p&gt;
+&lt;p&gt;The change matters because it breaks two assumptions that cybersecurity has long relied on. Attackers can now build bespoke tools for individual targets instead of reusing the same frameworks, so defences based on recognising familiar patterns no longer suffice. And vulnerabilities, once treated as a scarce resource that was expensive to find, are now cheap to discover and turn into working attack tools.&lt;/p&gt;
+&lt;p&gt;Microsoft's answer is to give defenders the same kind of AI firepower. It has built an agent-based threat detection platform called Perception, organised into three groups: "red agents" that simulate attacks to find gaps before criminals do, "blue agents" that triage alerts and investigate incidents, and "green agents" that implement fixes and write new detection rules. Weston stressed that humans remain at the centre of decision-making, comparing the setup to a self-driving car that still needs a driver supervising the journey. In tests based on historical cases, the agents reached 95 to 99 percent accuracy relative to human experts.&lt;/p&gt;
+&lt;p&gt;The warning comes as Microsoft chief executive Satya Nadella has separately cautioned that much of the world's critical infrastructure is effectively "unpatchable", with ageing industrial equipment and firmware that cannot receive conventional security updates. Weston said the goal is for the best AI security to remain invisible to ordinary users, with protection improving at the same pace as the threats.&lt;/p&gt;
+&lt;p&gt;What the interview did not establish is how many of the newly discovered vulnerabilities have actually been exploited in attacks, rather than simply reported. That gap matters: a flood of new findings only becomes a crisis if attackers can turn them into breaches faster than defenders can patch them.&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Illustration — not a photograph.&lt;/em&gt;&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.ynetnews.com/tech-and-digital/article/rjmig900yxg"&gt;Ynetnews&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.techradar.com/pro/security/remember-there-is-a-lot-of-stuff-in-our-critical-infrastructure-thats-unpatchable-microsoft-ceo-satya-nadella-warns-more-outages-of-key-networks-could-be-coming"&gt;TechRadar&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000467/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/11/microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000467"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000467"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/11/microsoft-warns-of-ai-attack-factories-as-vulnerability-reports-surge.html" title="Microsoft warns of AI-powered 'attack factories' as vulnerability reports surge ninefold"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

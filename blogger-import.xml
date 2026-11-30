@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-11-30T17:28:42+00:00</updated>
+  <updated>2026-11-30T18:34:10+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -16115,6 +16115,37 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000502"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000502"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/11/congo-ebola-deaths-pass-6000-health-workers-attacked.html" title="Congo's Ebola death toll passes 6,000 as attacks hit health workers"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000503</id>
+    <published>2026-11-30T18:34:10+00:00</published>
+    <updated>2026-11-30T18:34:10+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Anthropic pushes its next AI model to January as its chief urges a speed limit on self-improving AI</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/anthropic-delays-next-model-training-amodei-safety-essay.webp" alt="Anthropic pushes its next AI model to January as its chief urges a speed limit on self-improving AI" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Illustration — not a photograph&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Illustration — not a photograph.&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic will wait until at least January before starting training on its next major AI model, its chief executive said on Monday, in what he framed as a deliberate slowdown.&lt;/p&gt;
+&lt;p&gt;Dario Amodei disclosed the delay in a new essay, "We Must Pace the Frontier, Part 2," published on November 30. Training had been scheduled to begin in November. The company is using the extra six weeks to strengthen security around its model weights and improve its alignment work, which aims to keep AI systems acting in line with human values.&lt;/p&gt;
+&lt;p&gt;Amodei stressed that no incident forced the decision. "This delay was not due to any safety or security incidents or a credible concern that such an incident had occurred — we undertook it proactively, to hold ourselves to a higher standard of safety," he wrote. He added that Anthropic would extend the delay past January if progress fell short by then.&lt;/p&gt;
+&lt;p&gt;The essay also introduces an experiment the company calls a speed limit on recursive self-improvement, the process by which an AI model helps build a more capable successor, which then helps build the next one. For the first 14 days after a new frontier model finishes training, Anthropic will not use it for research aimed at improving future models. Safety work is exempt.&lt;/p&gt;
+&lt;p&gt;Amodei is asking lawmakers to go further, laying out five principles for frontier AI legislation: mandatory risk assessments when new models are trained or deployed internally, rigorous testing by government or independent third parties, and evaluators embedded inside AI labs. He proposes a 60 to 90 day waiting period before a newly trained frontier model can be used to improve its successors, and rules to block models that cross capability thresholds without matching safety measures.&lt;/p&gt;
+&lt;p&gt;The slowdown is already reshaping staffing. Dozens of technical employees have moved from capability teams into safety, security and monitoring work, and Anthropic is moving more than 100 more. The company says it has set up restricted computing clusters to protect its model weights, and used its own models to find and fix more than 18,000 security issues in its internal systems. Some frontier releases have also been paused while misuse safeguards are strengthened.&lt;/p&gt;
+&lt;p&gt;The essay follows a September piece in which Amodei first argued that AI development needed pacing so safety could keep up. It lands less than two weeks after Anthropic went public in what was described as the largest IPO ever, and weeks after it agreed to independent third-party assessment by the nonprofit METR.&lt;/p&gt;
+&lt;p&gt;What is not yet clear is which model the delay affects, as Anthropic has not named it, nor how far the shift pushes back future releases. It is also unknown whether Congress will take up the legislation, or how rival labs will respond to a competitor voluntarily slowing down.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBVS3V0enUyMDd2cU1lcmhraWNTbzBaUG9qWmxqbjVmRkdTMHBDeEhhZDN5M0l5aUVmWTJRV3NzZ0ZNaEFnM2diWlpobThSTWZEaTJrNkhGdWVLRDVLazhaRUJfUnhZR1lsWnB6VWxnVmp3VE0?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US:en"&gt;Axios&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30/"&gt;Reuters&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000503/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/11/anthropic-delays-next-model-training-amodei-safety-essay.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000503"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000503"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/11/anthropic-delays-next-model-training-amodei-safety-essay.html" title="Anthropic pushes its next AI model to January as its chief urges a speed limit on self-improving AI"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

@@ -9,7 +9,7 @@ heroLabel: "An empty chair at the head of the table"
 heroTone: "linear-gradient(135deg,#14181d,#3d4a58)"
 heroImage: "/images/articles/sanchez-resigns-socialist-party-leader-election-loss.webp"
 sourceName: "AP News"
-sourceUrl: "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5&hl=en-US&gl=US&ceid=US:en"
+sourceUrl: "https://www.reflector.com/news/national/after-election-loss-spanish-prime-minister-resigns-as-leader-of-the-socialist-party/article_32e0613a-5014-5f41-8422-688445acf4c7.html"
 sourceName2: "Al Jazeera"
 sourceUrl2: "https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat"
 ---
@@ -36,5 +36,5 @@ What comes next is still open. Feijóo must still negotiate a coalition agreemen
 
 ## Sources
 
-- [AP News — After election loss, Spanish prime minister resigns as leader of the Socialist Party](https://news.google.com/rss/articles/CBMiogFBVV95cUxQSFRSempXeV9KVENsMDl0NUR0WkxYVktXbjVOaWk1RGthWVhrM0RHT0lrM2RNdWgtcFpUR29FZ0R3ZnNZUHRwMWs3SnBOYV9lNGJVQTVJa0dtay1NQ2VSOXN4UjFmWTBTd3pLRjBtandoX0FaUVFxYzR5YlN2bnphcF9uWXBWZWF2d3JnVGRjd1o1ODVuWUFrcFQzenlfem5DQ2c?oc=5&hl=en-US&gl=US&ceid=US:en)
+- [AP News, via The Reflector — After election loss, Spanish prime minister resigns as leader of the Socialist Party](https://www.reflector.com/news/national/after-election-loss-spanish-prime-minister-resigns-as-leader-of-the-socialist-party/article_32e0613a-5014-5f41-8422-688445acf4c7.html)
 - [Al Jazeera — Spain's Sanchez resigns as Socialist Party leader following election defeat](https://www.aljazeera.com/news/2026/11/30/spains-pm-sanchez-resigns-as-socialist-leader-following-election-defeat)

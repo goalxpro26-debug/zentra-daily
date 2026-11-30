@@ -81,7 +81,13 @@ def main() -> None:
     if hero:
         img_url = f"https://raw.githubusercontent.com/{REPO}/main/public{hero}"
         content_lines.append(f'<p><img src="{img_url}" alt="{escape(title)}" /></p>')
-        content_lines.append("<p><em>Illustration — not a photograph</em></p>")
+        # The article body already opens with its own caption line
+        # (*Photo: ...* for real photos, *Illustration ...* for artwork),
+        # so do NOT add a hardcoded caption here. Only fall back to the
+        # illustration caption when the body has no caption line at all.
+        first = next((l.strip() for l in body.strip().split("\n") if l.strip()), "")
+        if not first.startswith("*"):
+            content_lines.append("<p><em>Illustration — not a photograph</em></p>")
     content_lines += md_to_html(body)
     content_html = "\n".join(content_lines)
 

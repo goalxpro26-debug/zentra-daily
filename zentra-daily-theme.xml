@@ -60,6 +60,13 @@
     .zd-grid > article:first-child .zd-card-body p { font-size: 15.5px; }
     /* Pager */
     .zd-pager { display: flex; justify-content: space-between; margin-top: 34px; font-weight: 800; font-size: 15px; }
+    /* Search */
+    .zd-search { display: flex; gap: 8px; margin: 0 0 22px; }
+    .zd-search input { flex: 1; border: 1px solid #ddd; border-radius: 999px; padding: 10px 16px; font-size: 14.5px; font-family: inherit; }
+    .zd-search button { border: 1px solid #111; background: #111; color: #fff; border-radius: 999px; padding: 10px 18px; font-size: 14px; font-weight: 700; cursor: pointer; }
+    /* AdSense placeholder slots — empty until ad units are pasted in */
+    .zd-adslot { border: 1px dashed #ccc; border-radius: 12px; min-height: 90px; display: flex; align-items: center; justify-content: center; color: #aaa; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; margin: 0 0 22px; }
+    .zd-adslot-article { margin: 26px 0 0; }
     /* Article page */
     .zd-article { max-width: 760px; margin: 0 auto; }
     .zd-cat { font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #555; margin-bottom: 6px; }
@@ -121,14 +128,18 @@
         <a expr:href='data:blog.homepageUrl + "search/label/Entertainment"'>Entertainment</a>
         <a expr:href='data:blog.homepageUrl + "search/label/Learning"'>Learning</a>
       </nav>
+      <form class='zd-search' expr:action='data:blog.homepageUrl + "search"' method='get' role='search'>
+        <input name='q' placeholder='Search Zentra Daily…' type='text'/>
+        <button type='submit'>Search</button>
+      </form>
 
-      <b:section class='main' id='main' showaddelement='no'>
+      <b:section class='main' id='main' showaddelement='yes'>
         <b:widget id='Blog1' locked='true' title='Blog Posts' type='Blog' version='1'>
           <b:widget-settings>
             <b:widget-setting name='showDateHeader'>false</b:widget-setting>
             <b:widget-setting name='showShareButtons'>false</b:widget-setting>
             <b:widget-setting name='showCommentLink'>false</b:widget-setting>
-            <b:widget-setting name='showAuthor'>true</b:widget-setting>
+            <b:widget-setting name='showAuthor'>false</b:widget-setting>
             <b:widget-setting name='showTimestamp'>true</b:widget-setting>
             <b:widget-setting name='showBacklinks'>false</b:widget-setting>
             <b:widget-setting name='showInlineAds'>false</b:widget-setting>
@@ -147,18 +158,21 @@
                   <h1><data:post.title/></h1>
                   <div class='zd-byline'>
                     <span class='zd-avatar'>ZD</span>
-                    <span>By <b><data:post.author/></b></span>
                     <span class='zd-time'><data:post.timestamp/></span>
                   </div>
                   <div class='zd-prose'>
                     <data:post.body/>
                   </div>
+                  <!-- AdSense: article-end slot — paste your ad unit code here after AdSense approval. Empty until then. -->
+                  <div class='zd-adslot zd-adslot-article'><span>Advertisement</span></div>
                   <div class='zd-back'>
                     <a expr:href='data:blog.homepageUrl'>← Back to Zentra Daily</a>
                   </div>
                 </article>
               </b:loop>
             <b:else/>
+              <!-- AdSense: homepage leaderboard slot — paste your ad unit code here after AdSense approval. Empty until then. -->
+              <div class='zd-adslot'><span>Advertisement</span></div>
               <div class='zd-grid'>
                 <b:loop values='data:posts' var='post'>
                   <article class='zd-news-card'>
@@ -180,7 +194,6 @@
                       <p><data:post.snippet/></p>
                       <div class='zd-byline'>
                         <span class='zd-avatar'>ZD</span>
-                        <span><data:post.author/></span>
                         <span class='zd-time'><data:post.timestamp/></span>
                       </div>
                     </div>
@@ -210,5 +223,39 @@
       </footer>
     </div>
   </div>
+  <script>//<![CDATA[
+    // Fill homepage card thumbnails from the post feed. Blogger gives no
+    // featured image for API-imported posts with externally hosted images,
+    // so read the first image out of each post's content instead.
+    (function () {
+      function firstImg(html) {
+        var m = /<img[^>]+src=["']([^"']+)["']/.exec(html || '');
+        return m ? m[1] : '';
+      }
+      function fill() {
+        var thumbs = document.querySelectorAll('.zd-thumb');
+        if (!thumbs.length) return;
+        fetch('/feeds/posts/default?alt=json')
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            var map = {};
+            (d.feed.entry || []).forEach(function (e) {
+              var link = (e.link || []).filter(function (l) { return l.rel === 'alternate'; })[0];
+              var img = firstImg(e.content ? e.content.$t : '');
+              if (link) {
+                if (img) map[link.href] = img;
+              }
+            });
+            thumbs.forEach(function (t) {
+              var src = map[t.href];
+              if (src) t.style.backgroundImage = 'url("' + src + '")';
+            });
+          })
+          .catch(function () {});
+      }
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fill);
+      else fill();
+    })();
+  //]]></script>
 </body>
 </html>

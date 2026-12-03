@@ -1,0 +1,44 @@
+---
+title: "Do adults need a measles booster vaccine? It’s complicated. - Ars Technica"
+sourceName: "Ars Technica"
+sourceUrl: "https://news.google.com/rss/articles/CBMiswFBVV95cUxObjZjMTczdGJHSUdfVkZaYnlZTnVGUFg0eVE2NEpnR1hoT2h0cGMtcWJiMnc4ZWkyUWViR0ZBYnpvZUxMSGVBcGZpSnhEUVZKNGdVV2N3V0pvenNwWk5TWVdvU2tER21nbGxMSlVhWGtURVJCUW1rZjA2S3NodkJFdDhoWUo5dHM5cEtnZWp2bVNNNzU3bDRGOVlfbkVWcTJUZG5PbldKVjc4d3NyZ3lmRW8wdw?oc=5&hl=en-US&gl=US&ceid=US:en"
+category: "Health"
+categorySlug: "health"
+published: "2026-12-02T12:00:02+00:00"
+fetched: "2026-12-02T15:57:37.784621+00:00"
+status: draft
+---
+
+# DRAFT — DO NOT PUBLISH AS-IS
+
+This file is a **discovery draft only**. It is not an article: it must be
+verified against the source, rewritten fresh in Zentra Daily's own words,
+and moved to `src/content/articles/` by a human editor before it can go
+live. Drafts in this folder are never built into the site.
+
+## Story
+
+**Source:** [Ars Technica]
+(https://news.google.com/rss/articles/CBMiswFBVV95cUxObjZjMTczdGJHSUdfVkZaYnlZTnVGUFg0eVE2NEpnR1hoT2h0cGMtcWJiMnc4ZWkyUWViR0ZBYnpvZUxMSGVBcGZpSnhEUVZKNGdVV2N3V0pvenNwWk5TWVdvU2tER21nbGxMSlVhWGtURVJCUW1rZjA2S3NodkJFdDhoWUo5dHM5cEtnZWp2bVNNNzU3bDRGOVlfbkVWcTJUZG5PbldKVjc4d3NyZ3lmRW8wdw?oc=5&hl=en-US&gl=US&ceid=US:en)
+
+**Published:** 2026-12-02 12:00:02+00:00
+
+## RSS summary (headline + short summary only — NOT article text)
+
+Do adults need a measles booster vaccine? It’s complicated. Ars Technica ‘Bitterly shameful’: After US loses measles-free status, Duke health experts encourage vaccination The Duke Chronicle Vineyard vulnerable as measles cases rise across country MV Times Measles Cases in the Bay Area: How to Check Your Vaccination Status and Who Needs a Booster KQED Measles is again endemic in the Americas. What it means for parents Mexico News Daily
+
+## Outline (to fill in while writing)
+
+- Lead: who / what / where / when, in one sentence.
+- What happened: the key facts, each verified against the source.
+- Why it matters: context for a general reader.
+- What is still unknown / disputed: say so explicitly; do not fill gaps.
+
+## To verify before writing
+
+- [ ] Open the source link and confirm the facts above are still current.
+- [ ] Confirm names, numbers and dates against the source (and a second
+      credible source for anything contested).
+- [ ] Do not copy the source headline or wording — write a fresh headline.
+- [ ] Add a Sources section linking the source(s) used.
+- [ ] 600+ words, Zentra Daily style (clear, plain, no hype).

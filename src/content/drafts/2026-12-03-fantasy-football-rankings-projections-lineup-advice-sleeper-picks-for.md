@@ -1,0 +1,44 @@
+---
+title: "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 13 from proven model - CBS Sports"
+sourceName: "CBS Sports"
+sourceUrl: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkp4WmRxQTBkbUdwRTNxUkhEXzliWDdiZWF1bjVSbmd3aUFLY28xalB3X1pMM0xCNV90eEpudkFacU1iQm9MZjBDelRQd0J2b3A3RWNVU0FyOGpOYm1hSUVpNi14bjNfY0s1MXpZbEdCTGlXTkNyR0lBYUxBeXlKRjFBWjU4X0ozcTBYRHYyc2pYUXpzUWlteHNqdks1YU5BMUw3RG1kRW9ESnduODJORXY4czMwOUsxLVIxYVJYSGZ1bjhj?oc=5&hl=en-US&gl=US&ceid=US:en"
+category: "Sports"
+categorySlug: "sports"
+published: "2026-12-03T15:36:05+00:00"
+fetched: "2026-12-03T19:57:45.094508+00:00"
+status: draft
+---
+
+# DRAFT — DO NOT PUBLISH AS-IS
+
+This file is a **discovery draft only**. It is not an article: it must be
+verified against the source, rewritten fresh in Zentra Daily's own words,
+and moved to `src/content/articles/` by a human editor before it can go
+live. Drafts in this folder are never built into the site.
+
+## Story
+
+**Source:** [CBS Sports]
+(https://news.google.com/rss/articles/CBMixAFBVV95cUxQSkp4WmRxQTBkbUdwRTNxUkhEXzliWDdiZWF1bjVSbmd3aUFLY28xalB3X1pMM0xCNV90eEpudkFacU1iQm9MZjBDelRQd0J2b3A3RWNVU0FyOGpOYm1hSUVpNi14bjNfY0s1MXpZbEdCTGlXTkNyR0lBYUxBeXlKRjFBWjU4X0ozcTBYRHYyc2pYUXpzUWlteHNqdks1YU5BMUw3RG1kRW9ESnduODJORXY4czMwOUsxLVIxYVJYSGZ1bjhj?oc=5&hl=en-US&gl=US&ceid=US:en)
+
+**Published:** 2026-12-03 15:36:05+00:00
+
+## RSS summary (headline + short summary only — NOT article text)
+
+Fantasy football rankings, projections, lineup advice, sleeper picks for Week 13 from proven model CBS Sports NFL Fantasy 2026 Start 'Em, Sit 'Em: Quarterbacks for Week 13 NFL.com Fantasy football matchup ranks: Sam Darnold, Stefon Diggs with prime matchups ESPN Travis Etienne, Aaron Jones, And More Must-Start Fantasy Football Running Backs In Week 13 Yahoo Sports Kyren Williams, Emmett Johnson, And More Must-Sit Fantasy Football Running Backs in Week 13 Sports Illustrated
+
+## Outline (to fill in while writing)
+
+- Lead: who / what / where / when, in one sentence.
+- What happened: the key facts, each verified against the source.
+- Why it matters: context for a general reader.
+- What is still unknown / disputed: say so explicitly; do not fill gaps.
+
+## To verify before writing
+
+- [ ] Open the source link and confirm the facts above are still current.
+- [ ] Confirm names, numbers and dates against the source (and a second
+      credible source for anything contested).
+- [ ] Do not copy the source headline or wording — write a fresh headline.
+- [ ] Add a Sources section linking the source(s) used.
+- [ ] 600+ words, Zentra Daily style (clear, plain, no hype).

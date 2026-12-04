@@ -1,0 +1,44 @@
+---
+title: "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear - Reuters"
+sourceName: "Reuters"
+sourceUrl: "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5&hl=en-US&gl=US&ceid=US:en"
+category: "Business & Economy"
+categorySlug: "business-economy"
+published: "2026-12-04T06:38:47+00:00"
+fetched: "2026-12-04T08:57:12.521125+00:00"
+status: draft
+---
+
+# DRAFT — DO NOT PUBLISH AS-IS
+
+This file is a **discovery draft only**. It is not an article: it must be
+verified against the source, rewritten fresh in Zentra Daily's own words,
+and moved to `src/content/articles/` by a human editor before it can go
+live. Drafts in this folder are never built into the site.
+
+## Story
+
+**Source:** [Reuters]
+(https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5&hl=en-US&gl=US&ceid=US:en)
+
+**Published:** 2026-12-04 06:38:47+00:00
+
+## RSS summary (headline + short summary only — NOT article text)
+
+Stocks drop as AI jitters return, bitcoin extends fall on encryption fear Reuters Bitcoin drops 12% as quantum security worries grow CNBC Why Even Bitcoin Diehards Are Bailing on Crypto Bloomberg.com Bitcoin crashes to a two-year low as Washington and Big Tech sounds an encryption alarm Yahoo Finance Bitcoin Falls on Mounting Encryption Security Concerns WSJ
+
+## Outline (to fill in while writing)
+
+- Lead: who / what / where / when, in one sentence.
+- What happened: the key facts, each verified against the source.
+- Why it matters: context for a general reader.
+- What is still unknown / disputed: say so explicitly; do not fill gaps.
+
+## To verify before writing
+
+- [ ] Open the source link and confirm the facts above are still current.
+- [ ] Confirm names, numbers and dates against the source (and a second
+      credible source for anything contested).
+- [ ] Do not copy the source headline or wording — write a fresh headline.
+- [ ] Add a Sources section linking the source(s) used.
+- [ ] 600+ words, Zentra Daily style (clear, plain, no hype).

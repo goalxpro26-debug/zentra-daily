@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-06T23:03:10+00:00</updated>
+  <updated>2026-12-06T23:03:11+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -20610,6 +20610,35 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000644"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000644"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/nsa-weighing-restrictions-ai-cryptography-research.html" title="NSA weighs restrictions on AI cryptography research as Google, OpenAI and Anthropic pause work"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000645</id>
+    <published>2026-12-06T23:03:11+00:00</published>
+    <updated>2026-12-06T23:03:11+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Apple weighs an App Store for AI agents, report says</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/apple-app-store-ai-agents.webp" alt="Apple weighs an App Store for AI agents, report says" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: Apple Park in Cupertino at sunset. (Nils Huenerfuerst, CC0, via Wikimedia Commons)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Apple has held internal discussions about building an App Store for AI agents, Bloomberg's Mark Gurman reported on Sunday. Under one idea in the report, downloading an iPhone app would also install the app's companion AI agent, which Siri could then use.&lt;/p&gt;
+&lt;p&gt;The Verge reported the discussions on Sunday, citing Gurman's Power On newsletter. Apple has announced no such store, and the report gives no launch date, price, or name. Internal discussions do not always become products.&lt;/p&gt;
+&lt;p&gt;The idea would let Apple move toward AI agents while keeping the App Store at the center of the iPhone. Gurman compared the model to iMessage extensions, which arrive with the app that provides them. According to a summary of the report, Gurman put Apple's App Store business at more than $20 billion a year and said a shift away from apps could put part of that revenue at risk.&lt;/p&gt;
+&lt;p&gt;The report also describes tension inside Apple. Software chief Craig Federighi has pushed back on rebuilding iOS from the ground up, according to the report, and the agent concepts in development build on the existing system. Gurman called the bundling approach a legacy approach to software and suggested it may not be enough for Apple to catch up in AI.&lt;/p&gt;
+&lt;p&gt;Apple's nearer-term work is already in developers' hands. A Siri AI preview in the iOS 27.3 beta lets developers expose actions and content to the assistant through App Intents. According to the report, Apple plans to start accepting those integrations for App Store review in spring 2027. Gurman has separately reported that Apple's own general-purpose agent is not expected before late 2027.&lt;/p&gt;
+&lt;p&gt;The stakes are plain. Apple is racing to turn Siri into a fully agentic chatbot that can carry out multi-step tasks, while rivals ship agents that browse the web and operate apps. A November job listing described Apple's own agent as software designed to navigate apps, browse the web, and write and debug code, according to iClarified.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"&gt;The Verge: Apple could build an App Store for AI agents&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.iclarified.com/104130/apple-considers-an-app-store-for-ai-agents-gurman"&gt;iClarified: Apple Considers an App Store for AI Agents [Gurman]&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.firstpost.com/tech/apple-app-store-for-ai-agents-marketplace-ai-strategy-mark-gurman-report-14064866.html"&gt;Firstpost: Apple explores new App Store model that could bundle AI agents with apps&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000645/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/apple-app-store-ai-agents.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000645"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000645"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/apple-app-store-ai-agents.html" title="Apple weighs an App Store for AI agents, report says"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

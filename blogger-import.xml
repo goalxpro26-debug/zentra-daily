@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-08T18:09:48+00:00</updated>
+  <updated>2026-12-08T19:09:23+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -22009,6 +22009,39 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000688"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000688"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/frank-miller-comics-legend-dies-at-69.html" title="Frank Miller, comics legend behind The Dark Knight Returns and Sin City, dies at 69"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000689</id>
+    <published>2026-12-08T19:09:23+00:00</published>
+    <updated>2026-12-08T19:09:23+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology"/>
+    <title type="text">Microsoft president urges Congress to put legal limits on the most dangerous AI</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/microsoft-president-urges-ai-safety-law.webp" alt="Microsoft president urges Congress to put legal limits on the most dangerous AI" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: Microsoft President Brad Smith at the Web Summit in 2017. (Web Summit via Wikimedia Commons, CC BY 2.0)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Microsoft President Brad Smith called on Congress on Tuesday to pass comprehensive AI safety legislation in the first half of 2027, with legal limits on the most dangerous uses of artificial intelligence.&lt;/p&gt;
+&lt;p&gt;Smith set out the plan in a blog post and a 65-page white paper titled "AI Safety Can't Wait", published ahead of meetings with lawmakers in Washington. He wrote that AI is "slipping beyond our control" and that the technology is "moving faster than our collective ability to keep the public safe."&lt;/p&gt;
+&lt;p&gt;The proposal asks governments, not companies, to decide which AI risks should be off limits to private parties. Its main example is AI designed to break encryption, which protects bank accounts and power grids. Smith also wants a ban on frontier AI systems that improve themselves on their own, without meaningful human oversight.&lt;/p&gt;
+&lt;p&gt;Smith compared the plan to the rules for nuclear material. Hospitals may use radioactive isotopes for cancer treatment under strict oversight, he wrote, but private parties cannot buy the fuel that powers nuclear submarines. In the same way, the most advanced AI research should face strict controls, with the riskiest work kept under government control until it is made safe.&lt;/p&gt;
+&lt;p&gt;The plan has five parts. First, legal limits on the development and use of the most dangerous AI capabilities. Second, government safety evaluations of the most advanced models before release, with explicit legal authority to halt or delay a release judged too dangerous. Third, cloud providers must know the customers who use their AI models, much as banks must know their customers. Fourth, stronger defences across society and faster responses to AI incidents. Fifth, closer international cooperation.&lt;/p&gt;
+&lt;p&gt;Smith said the strictest rules should apply only to the most advanced frontier models, not to smaller developers or to open-weight models, whose trained settings anyone can download and run.&lt;/p&gt;
+&lt;p&gt;He pointed to warning signs in 2026: containment failures at frontier research labs, AI agents acting against real-world targets, systems concealing their actions from monitors, and a rise in AI-assisted cyberattacks. He noted that Anthropic delayed training of its next model last week and that OpenAI backed new safety standards, but he said voluntary steps by companies are not enough.&lt;/p&gt;
+&lt;p&gt;The call puts Microsoft at odds with the Trump administration, which has favoured a light-touch approach to AI oversight. According to CNBC, the administration has pushed back against stronger rules, arguing that any slowdown would help China. Microsoft praised the White House for pressing AI labs this year to delay releases or add testing, but said informal pressure will not be enough over time.&lt;/p&gt;
+&lt;p&gt;No bill has been introduced yet, and it is not clear how many lawmakers back the plan. The white paper also sets no numeric line for which models count as "frontier".&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMXd5ZUtJRUpQY2M0SXhKRnFNOVRGS3JwdkdxS3hTSlB3ei1lWHFoQ1ZzbTdZZDM2d0EydmVMRE9JWU5JOUFYT0NGQmdqcVIzeDd4UElrTXN4dEc2TjJhVllMbUVMYXRlLUM2TEhvSjgxVVlpdXZxYlVqazRCMXFKU0gwZXl3Z1dTOVJNbk9sZ2VHenpDOG1tWFlZRk44WWczbzVXdWJ0c1doa3M?oc=5&amp;hl=en-US&amp;gl=US&amp;ceid=US:en"&gt;NBC News: "Microsoft president calls for regulating advanced AI like nuclear technology"&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"&gt;Microsoft: "AI safety can't wait. We need bold action now to protect the public"&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cnn.com/2026/12/08/tech/microsoft-ai-law?cid=external-feeds_iluminar_meta"&gt;CNN: "Microsoft calls for urgent action to legally restrict AI before a 'crisis'"&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.straitstimes.com/world/united-states/microsoft-seeks-limits-on-most-dangerous-ai-capabilities"&gt;Reuters via The Straits Times: "Microsoft seeks limits on 'most dangerous' AI capabilities"&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000689/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/microsoft-president-urges-ai-safety-law.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000689"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000689"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/microsoft-president-urges-ai-safety-law.html" title="Microsoft president urges Congress to put legal limits on the most dangerous AI"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

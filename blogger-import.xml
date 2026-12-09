@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-08T23:02:45+00:00</updated>
+  <updated>2026-12-09T00:01:04+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -22163,6 +22163,38 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000693"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000693"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/afghanistan-strikes-targets-in-pakistan-balochistan.html" title="Afghanistan says it hit targets inside Pakistan in retaliation for airstrikes"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000694</id>
+    <published>2026-12-09T00:01:04+00:00</published>
+    <updated>2026-12-09T00:01:04+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Anthropic bars Claude from work aimed at breaking encryption</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/anthropic-bars-claude-from-breaking-encryption.webp" alt="Anthropic bars Claude from work aimed at breaking encryption" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: The building at 500 Howard Street in San Francisco, home to Anthropic's headquarters. The photo was taken in January 2020, when Slack occupied the building. (HaeB via Wikimedia Commons, CC BY-SA 4.0)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Anthropic said on Tuesday it will bar users from using its Claude AI models to develop new or improved methods for breaking widely used encryption, and it has added safeguards to enforce the ban.&lt;/p&gt;
+&lt;p&gt;The safeguards are live on Claude Opus 5.5, Fable 5.2 and Mythos 5.2, the company said. They apply to all customers, including members of its Cyber Verification Program, a group of vetted security researchers who get wider access to the models for defensive work.&lt;/p&gt;
+&lt;p&gt;The updated usage policy also bars using Claude to solve the mathematical problems that the security of widely used cryptography relies on, according to Reuters. The ban covers attacks on standard encryption algorithms, their post-quantum replacements and the design of secure communication protocols.&lt;/p&gt;
+&lt;p&gt;Anthropic said the change responds to the growing mathematical skill of advanced AI models. Security researchers have warned that such models could one day help crack the encryption that protects banking, messaging and government communications.&lt;/p&gt;
+&lt;p&gt;The company said the safeguards should affect fewer than 0.006 percent of Opus sessions. It also said some legitimate work may be blocked by mistake, including research into new cryptography, number theory and computational complexity, and it said it would work to reduce those false blocks.&lt;/p&gt;
+&lt;p&gt;Ordinary security work stays allowed. Users can still add encryption to an app, fix flaws in encryption code and replace outdated cipher suites, according to Anthropic. Teaching published cryptography is also still allowed.&lt;/p&gt;
+&lt;p&gt;The move follows a week of warnings from Washington. On December 2, the National Security Agency urged operators of national security systems to speed up their move to post-quantum cryptography. On December 3, Anthropic joined Amazon, Apple, Google, Meta, Microsoft, OpenAI and others in a joint statement backing that call.&lt;/p&gt;
+&lt;p&gt;On December 5, Anthropic and OpenAI said in a joint statement that researchers at each company had separately found weaknesses in some of the cryptography that protects the internet while testing unreleased models. The companies said they reported the findings to the United States government and that the weaknesses are not an immediate threat to the public and do not affect the post-quantum standards set by the National Institute of Standards and Technology.&lt;/p&gt;
+&lt;p&gt;The New York Times reported on Tuesday that the weakness involves elliptic curve cryptography, which underpins Bitcoin, Ethereum and many other systems, and that Anthropic found it in October and OpenAI reproduced it in November. Reuters reported on Monday that the NSA was weighing restrictions on AI-powered cryptography research and that Anthropic and OpenAI had already paused some related work at the agency's request.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/legal/litigation/anthropic-bars-claude-use-new-methods-break-encryption-2026-12-08/"&gt;Reuters: Anthropic bars Claude use for new methods to break encryption&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"&gt;TechCrunch: Anthropic bans use of Claude to research vulnerabilities in widely used encryption&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.anthropic.com/news/joint-statement-cryptography"&gt;Anthropic and OpenAI: Joint statement on recent advances in cryptography&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000694/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/anthropic-bars-claude-from-breaking-encryption.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000694"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000694"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/anthropic-bars-claude-from-breaking-encryption.html" title="Anthropic bars Claude from work aimed at breaking encryption"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

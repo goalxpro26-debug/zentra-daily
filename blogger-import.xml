@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-09T17:07:01+00:00</updated>
+  <updated>2026-12-09T18:08:17+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -22667,6 +22667,37 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000709"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000709"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/fed-expected-to-raise-rates-december-2026.html" title="Fed expected to raise rates a quarter point as Trump presses for a cut"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000710</id>
+    <published>2026-12-09T18:08:17+00:00</published>
+    <updated>2026-12-09T18:08:17+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Windows 11 closes 2026 with faster search, a new Run dialog and 1,329 security fixes</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/windows-11-december-2026-update.webp" alt="Windows 11 closes 2026 with faster search, a new Run dialog and 1,329 security fixes" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: The redesigned Windows Search experience in Windows 11. (Microsoft via Wccftech)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Microsoft released its final Windows 11 update of 2026 on Tuesday, December 8, bringing a rebuilt search experience, a modernized Run dialog and fixes for 1,329 security vulnerabilities across its products.&lt;/p&gt;
+&lt;p&gt;The cumulative update, KB5135566, is available through Windows Update for Windows 11 versions 25H2 and 26H2 and supported 24H2 editions, according to Microsoft. It moves 26H2 to Build 26300.10248 and 25H2 to Build 26200.10248, Windows Latest reported.&lt;/p&gt;
+&lt;p&gt;The headline change is Windows Search, rebuilt in the WinUI 3 framework. Search no longer opens a web view each time it runs. Results now appear in a single compact list, and users can complete everyday tasks directly from search, including adjusting screen brightness, turning on Bluetooth and switching to dark mode, according to Microsoft. In testing by Windows Latest, the new Search used 26.3 MB of memory, about 15 to 20 percent less than the old version. The new Search is available in English at first, and Microsoft is rolling it out gradually, so it may not appear at once for every user.&lt;/p&gt;
+&lt;p&gt;The Run dialog, opened with Win and R, has also been rebuilt in WinUI 3 with a Fluent design and dark mode. It is optional. Users can turn it on under Settings, System, Advanced, and switch back to the old dialog at any time. Microsoft's Command Line team said the new Run opens in a median of 94 milliseconds, compared with 103 milliseconds for the old one, Windows Latest reported.&lt;/p&gt;
+&lt;p&gt;File Explorer search from This PC now uses the Windows search index, which makes it faster and consistent with search from File Explorer Home. Windows Hello can briefly brighten the screen so facial recognition works in dark rooms. The update also lets players open Quick Settings without leaving Xbox Mode, reduces cursor lag during screen recording and game streaming, and lets users disable Sticky Keys shortcuts directly from the notification that triggers them.&lt;/p&gt;
+&lt;p&gt;The security fixes are the largest part of the release. Microsoft addressed 1,329 vulnerabilities across its products, with Windows accounting for 811 and Microsoft Office for 220, according to figures from the Microsoft Security Response Center cited by Wccftech. The Windows 11 update also fixes a boot loop issue affecting PCs with certain legacy disc-burning software drivers, along with printing errors, SQL Server connection problems and incorrect Copilot key behavior. Microsoft has also expanded the rollout of renewed Secure Boot certificates.&lt;/p&gt;
+&lt;p&gt;Not every issue is resolved. An actively exploited Microsoft Exchange vulnerability still needs temporary mitigation, and Microsoft has acknowledged a file synchronization issue affecting Autodesk Desktop Connector users, Wccftech reported.&lt;/p&gt;
+&lt;p&gt;Microsoft will not release an optional preview update in the second half of December because of the holidays, and regular updates resume in January 2027. Some features in this release roll out gradually, so installing the update will not unlock every change immediately.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://wccftech.com/windows-11s-final-major-update-of-2026-brings-faster-search-a-modernized-run-dialog-over-1300-security-vulnerabilities-addressed-across-microsoft-products/"&gt;Wccftech: "Windows 11's Final Major Update Of 2026 Brings Faster Search, A Modernized Run Dialog &amp;amp; Over 1,300 Security Vulnerabilities Addressed Across Microsoft Products"&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.windowslatest.com/2026/12/08/i-tested-windows-11-december-2026-update-heres-everything-new-improved-and-fixed/"&gt;Windows Latest: "I tested Windows 11 December 2026 update. Here's everything new, improved, and fixed"&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.makeuseof.com/windows-search-is-now-fully-native-and-doesnt-open-a-web-instance-every-time-you-press-win-s/"&gt;MakeUseOf: "I installed this update and Windows Search finally stopped hogging memory"&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000710/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/windows-11-december-2026-update.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000710"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000710"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/windows-11-december-2026-update.html" title="Windows 11 closes 2026 with faster search, a new Run dialog and 1,329 security fixes"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

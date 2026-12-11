@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-11T03:08:18+00:00</updated>
+  <updated>2026-12-11T04:03:33+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -23775,6 +23775,37 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000743"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000743"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/cyberattacks-hit-state-unemployment-payroll-systems.html" title="Cyberattacks hit unemployment and payroll systems in at least 17 states"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000744</id>
+    <published>2026-12-11T04:03:33+00:00</published>
+    <updated>2026-12-11T04:03:33+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Microsoft issues emergency fix for IIS flaw under active attack</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/microsoft-issues-emergency-fix-iis-flaw-under-active-attack.webp" alt="Microsoft issues emergency fix for IIS flaw under active attack" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: Building 92 at Microsoft headquarters in Redmond, Washington. (Coolcaesar via Wikimedia Commons, CC BY-SA 4.0)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Microsoft said on Thursday it is releasing an emergency security update outside its regular monthly schedule to fix a critical flaw in its Internet Information Services web server software, which the company said attackers are already exploiting.&lt;/p&gt;
+&lt;p&gt;The flaw could let attackers get around access restrictions in applications, steal sensitive data, knock systems offline, or take control of affected servers from a distance, Microsoft said. The update covers supported versions of Windows 10 and Windows 11, along with several editions of Windows Server, according to Reuters.&lt;/p&gt;
+&lt;p&gt;The emergency release came two days after Microsoft shipped a fix for a separate flaw in the same software, tracked as CVE-2026-142748 and known to researchers as NemesIIS. That flaw affects ASP.NET on .NET Framework, and lets an attacker run code on a server by sending one crafted web request, with no sign-in needed, according to the U.S. Cybersecurity and Infrastructure Security Agency, known as CISA.&lt;/p&gt;
+&lt;p&gt;CISA added CVE-2026-142748 to its catalog of known exploited vulnerabilities on December 9, and urged organizations to patch at once, starting with servers that face the internet. The agency said the flaw affects .NET Framework versions 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1, depending on the Windows release.&lt;/p&gt;
+&lt;p&gt;Attacks began within a day of the December 8 fix going public, researchers said. Security firm Huntress counted 3,247 compromised servers in about 2,945 organizations by the afternoon of December 10, and said it had seen about 100 servers compromised in ten minutes during a new wave that morning.&lt;/p&gt;
+&lt;p&gt;Security firm ThreatDown said the December 10 emergency update covers a second exploited IIS flaw, tracked as CVE-2026-105519, and warned that servers already patched for NemesIIS still need it. Microsoft has not said how many servers are affected by the new flaw, and it is not yet clear who is behind the attacks.&lt;/p&gt;
+&lt;p&gt;CISA told organizations to install the December 8 updates and restart affected systems, then rotate ASP.NET machine keys and restart IIS, so keys stolen before the patch cannot be used to get back in. The agency said a web application firewall can block known attack attempts for now, but it does not replace the patch.&lt;/p&gt;
+&lt;p&gt;Internet Information Services, or IIS, is the web server software built into Windows Server and some versions of Windows. It runs websites and web applications for businesses, schools, and government offices, which is why security firms say even servers that only run default applications can be at risk.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/business/microsoft-issues-emergency-fix-critical-flaw-under-active-attack-2026-12-10/"&gt;Reuters: Microsoft issues emergency fix for critical flaw under active attack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"&gt;CISA: Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://support.threatdown.com/hc/en-us/articles/58477968341139-Critical-NET-Framework-vulnerability-NemesIIS-CVE-2026-142748"&gt;ThreatDown: Critical .NET Framework vulnerability (NemesIIS): CVE-2026-142748&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000744/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/microsoft-issues-emergency-fix-iis-flaw-under-active-attack.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000744"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000744"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/microsoft-issues-emergency-fix-iis-flaw-under-active-attack.html" title="Microsoft issues emergency fix for IIS flaw under active attack"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

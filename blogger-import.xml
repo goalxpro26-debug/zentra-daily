@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-16T09:00:54+00:00</updated>
+  <updated>2026-12-16T09:59:32+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -27548,6 +27548,35 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000865"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000865"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/us-fires-six-air-traffic-controllers-laguardia-crash-timecard-fraud.html" title="US fires six air traffic controllers in timecard fraud inquiry after LaGuardia crash"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000000866</id>
+    <published>2026-12-16T09:59:32+00:00</published>
+    <updated>2026-12-16T09:59:32+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Science &amp; Environment"/>
+    <title type="text">AI scans flag about 750 science papers with data matching random number generators</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/ai-scan-flags-750-papers-random-number-data.webp" alt="AI scans flag about 750 science papers with data matching random number generators" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: David Baker, professor of biochemistry and director of the Institute for Protein Design at the University of Washington. (Christopher Michel via the Institute for Protein Design)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Two researchers have used artificial intelligence tools to flag about 750 published science papers whose reported data match strings produced by random number generators, the journal Science reported on Tuesday, December 15. The flagged papers include one in Nature co-authored by David Baker, the University of Washington biochemist who shared the 2024 Nobel Prize in Chemistry.&lt;/p&gt;
+&lt;p&gt;Derik Kauffman of Blacklight Science, a firm building AI tools for scientific integrity, tagged 500 papers as suspicious after searching about 1 million papers, Science reported. Dan Elton of the Metascience Observatory, a nonprofit doing similar work, flagged 389 papers after searching roughly 8 million works in Europe PubMed Central, an open access database of biomedical and life sciences papers. About 150 papers appeared on both lists, according to Science.&lt;/p&gt;
+&lt;p&gt;The two men said they are not accusing any author of misconduct. Elton said some cases were minor, Science reported, including one where simulated data showed what a radiation detector output should look like. At least one paper flagged by Elton is already being retracted, according to Science, and both men said they were still sharing their findings with journals.&lt;/p&gt;
+&lt;p&gt;Random number generators do not produce truly random numbers. Each one starts from a starting value called a seed and follows fixed rules, so the same seed always gives the same sequence. Kauffman and Elton generated strings with popular generators and common seeds, then asked Anthropic's AI model Claude to search published data for matches, Science reported. Kauffman said the odds of real data matching a string dozens of numbers long are less than one in 1 quintillion.&lt;/p&gt;
+&lt;p&gt;The searches worked in part because many authors appear to have used common seeds. Papers from 2021 or earlier often contain a sequence from MATLAB, whose generator seed resets to zero at the start of each session, Science reported. Since 2021, Elton said, many suspect papers used the Python generator with the seed 42.&lt;/p&gt;
+&lt;p&gt;Baker said in an online statement that he was very concerned. "We are currently investigating these matters thoroughly and will provide a detailed report on how these errors arose," Baker said, according to Science. Gizmodo reported that Baker's team had published new measurements and made the data available for review. The flagged graphic contained measurements said to come from an electron microscope, Gizmodo reported.&lt;/p&gt;
+&lt;p&gt;In both searches, Nature Communications had the highest number of flagged papers. Elton said that was because the journal has strict rules on providing the data behind figures, which made the checks possible, according to Science.&lt;/p&gt;
+&lt;p&gt;Kauffman said many more papers may have escaped the search, because a generator run without a fixed seed cannot be traced this way. "It's never been a worse time to make up data," Kauffman said, according to Science.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;p&gt;- Science: [AI sniffs out hundreds of papers with data cooked up by random number generators](https://www.science.org/content/article/ai-sniffs-out-hundreds-papers-data-cooked-random-number-generators)&lt;/p&gt;
+&lt;p&gt;- Gizmodo: [AI startup claims hundreds of scientific papers used random number generators to produce data](https://gizmodo.com/ai-startup-claims-hundreds-of-scientific-papers-used-random-number-generators-to-produce-data-including-one-from-a-nobel-prize-winner-2000853018)&lt;/p&gt;
+&lt;p&gt;- Institute for Protein Design: [David Baker, PhD](https://www.ipd.uw.edu/david-baker/)&lt;/p&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000000866/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/ai-scan-flags-750-papers-random-number-data.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000866"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000000866"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/ai-scan-flags-750-papers-random-number-data.html" title="AI scans flag about 750 science papers with data matching random number generators"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

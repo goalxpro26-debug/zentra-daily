@@ -8,10 +8,10 @@ author: "Zentra Daily Newsroom"
 heroLabel: "Workers at the Los Bronces copper mine in Chile"
 heroTone: "linear-gradient(135deg,#2a1c10,#4a3420)"
 heroImage: "/images/articles/chile-halts-anglo-american-los-bronces-copper-mine-spill.webp"
-sourceName: "BBC News"
-sourceUrl: "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
-sourceName2: "LSE (AFP)"
-sourceUrl2: "https://www.lse.co.uk/news/operations-at-anglo-american-mine-in-chile-suspended-after-spill-04whu0ht8mf7wo7.html"
+sourceName: "LSE (AFP)"
+sourceUrl: "https://www.lse.co.uk/news/operations-at-anglo-american-mine-in-chile-suspended-after-spill-04whu0ht8mf7wo7.html"
+sourceName2: "Mining.com.au (Reuters)"
+sourceUrl2: "https://mining.com.au/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine/"
 ---
 
 *Photo: Workers at the Los Bronces copper mine in Chile. (Anglo American via Mining.com.au)*
@@ -48,6 +48,5 @@ Los Bronces sits about 65 kilometres east of Santiago and holds about 2 percent 
 
 ## Sources
 
-- [BBC News: Anglo American copper mine in Chile ordered to suspend operations after spill](https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss)
 - [LSE (AFP): Operations at Anglo American mine in Chile suspended after spill](https://www.lse.co.uk/news/operations-at-anglo-american-mine-in-chile-suspended-after-spill-04whu0ht8mf7wo7.html)
 - [Mining.com.au (Reuters): Chile orders suspension of Anglo American's mine](https://mining.com.au/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine/)

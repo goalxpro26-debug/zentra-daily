@@ -10,8 +10,8 @@ heroTone: "linear-gradient(135deg,#101820,#2e4a5a)"
 heroImage: "/images/articles/australia-home-affairs-cyber-attack-online-services.webp"
 sourceName: "Reuters"
 sourceUrl: "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/"
-sourceName2: "BBC News"
-sourceUrl2: "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+sourceName2: "AFP via Arab News"
+sourceUrl2: "https://www.arabnews.com/world/australias-home-affairs-department-says-hit-by-cyber-incident-3017129"
 ---
 
 *Photo: Australia's Minister for Cyber Security Tony Burke speaks at a press conference at Parliament House in Canberra on December 17, 2026, after a spate of cyber attacks. (AAP/Mick Tsikas via Reuters)*
@@ -45,5 +45,4 @@ The department did not say who was behind the incident affecting its services, o
 ## Sources
 
 - Reuters: [Australia's Home Affairs hit by cyber attack on online services](https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/)
-- BBC News: [Australia's Home Affairs department hit in latest wave of cyber-attacks](https://www.bbc.co.uk/news/articles/cqp8686d0k52o)
 - AFP via Arab News: [Australia's Home Affairs department says hit by 'cyber incident'](https://www.arabnews.com/world/australias-home-affairs-department-says-hit-by-cyber-incident-3017129)

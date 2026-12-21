@@ -8,15 +8,13 @@ author: "Zentra Daily Newsroom"
 heroLabel: "Frankie Valli performing in New York in October 2012"
 heroTone: "linear-gradient(135deg,#241423,#5b2a4a)"
 heroImage: "/images/articles/frankie-valli-four-seasons-singer-dies-92.webp"
-sourceName: "BBC News"
-sourceUrl: "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo"
-sourceName2: "People"
-sourceUrl2: "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383"
+sourceName: "People"
+sourceUrl: "https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383"
 ---
 
 *Photo: Frankie Valli performing on Broadway in New York on October 27, 2012. File photo. (SolarScott, CC BY 2.0, via Wikimedia Commons)*
 
-Frankie Valli, the lead singer of the American vocal group The Four Seasons, died on Sunday aged 92, his family said. The Valli family and The Four Seasons Organization announced his death the same day in a statement first shared with People magazine, and the BBC also reported the announcement.
+Frankie Valli, the lead singer of the American vocal group The Four Seasons, died on Sunday aged 92, his family said. The Valli family and The Four Seasons Organization announced his death the same day in a statement first shared with People magazine.
 
 No cause of death was given. Valli had been admitted to the intensive care unit at Cedars-Sinai Medical Center in Los Angeles in mid-December for treatment of undisclosed health problems, according to People. His family said he died at home, surrounded by family and close friends, and asked for privacy while they mourn.
 
@@ -40,5 +38,4 @@ Valli was married four times. He is survived by his wife Jackie Jacobs, whom he 
 
 ## Sources
 
-- BBC News: [Four Seasons singer Frankie Valli has died aged 92](https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo)
 - People: [Frankie Valli, lead singer of The Four Seasons, dies at 92](https://people.com/frankie-valli-four-seasons-singer-dead-age-92-7502383)

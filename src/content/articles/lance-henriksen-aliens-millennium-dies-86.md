@@ -8,8 +8,8 @@ author: "Zentra Daily Newsroom"
 heroLabel: "Lance Henriksen at Comic Con France in 2025"
 heroTone: "linear-gradient(135deg,#1c2733,#4a5a68)"
 heroImage: "/images/articles/lance-henriksen-aliens-millennium-dies-86.webp"
-sourceName: "BBC News"
-sourceUrl: "https://www.bbc.co.uk/news/articles/cmr44019er32o"
+sourceName: "CNN"
+sourceUrl: "https://www.cnn.com/2026/12/21/entertainment/actor-lance-henriksen-death-hnk"
 ---
 
 *Photo: Lance Henriksen at Comic Con France in 2025. (Miguel Discart and Kiri Karma, CC BY-SA 2.0, via Wikimedia Commons)*
@@ -34,6 +34,5 @@ He is survived by Jane Henriksen, his children Alcamy and Sage, his son-in-law D
 
 ## Sources
 
-- [BBC News: Aliens and Terminator actor Lance Henriksen dies at 86](https://www.bbc.co.uk/news/articles/cmr44019er32o)
 - [CNN: Actor Lance Henriksen, star of Millennium and Aliens, dies at 86](https://www.cnn.com/2026/12/21/entertainment/actor-lance-henriksen-death-hnk)
 - [People: Lance Henriksen, Aliens and Millennium actor, dies at 86](https://people.com/lance-henriksen-dead-aliens-millenium-star-was-86-12188580)

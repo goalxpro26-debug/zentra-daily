@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-22T08:00:41+00:00</updated>
+  <updated>2026-12-22T08:59:26+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -32119,6 +32119,38 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001007"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001007"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/congress-bans-prediction-market-death-war-bets.html" title="Congress passes bill to ban prediction market bets on death and war"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000001008</id>
+    <published>2026-12-22T08:59:26+00:00</published>
+    <updated>2026-12-22T08:59:26+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Apple patches iPhone flaw that may have been used in targeted attacks</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/apple-patches-iphone-zero-day-targeted-attacks.webp" alt="Apple patches iPhone flaw that may have been used in targeted attacks" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: An iPhone. (The Hacker News)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;Apple released iOS 27.3.1 and iPadOS 27.3.1 on Monday, December 21, to fix a security flaw that the company said may have been used in attacks on specific people, The Hacker News reported. The updates are available now for supported iPhones and iPads, according to Apple.&lt;/p&gt;
+&lt;p&gt;The flaw is tracked as CVE-2026-145459, The Hacker News reported. It sits in MobileBackup, the part of the system that handles device backups. Apple said a specially built SQLite database could allow an attacker to run code on a device when the database is processed during a backup, according to The Hacker News.&lt;/p&gt;
+&lt;p&gt;Apple said it fixed the problem by restricting the folders where SQLite databases are processed during backup, The Hacker News reported.&lt;/p&gt;
+&lt;p&gt;"Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3," the company said in its advisory, according to The Hacker News.&lt;/p&gt;
+&lt;p&gt;Apple did not name the people targeted or say who carried out the reported attack, SecurityWeek reported. The company also did not say how a malicious database would reach a phone, according to SecurityWeek.&lt;/p&gt;
+&lt;p&gt;Apple credited Maddie Stone of OpenAI and Bill Marczak of the Citizen Lab at the University of Toronto's Munk School with finding and reporting the flaw, The Hacker News reported. The Citizen Lab studies digital surveillance and threats against civil society, according to SecurityWeek. Stone described the flaw on X as an in-the-wild zero-day, SecurityWeek reported. No link to a spyware company has been confirmed, according to SecurityWeek.&lt;/p&gt;
+&lt;p&gt;The same updates fix two other flaws, The Hacker News reported. One, tracked as CVE-2026-145443, is in WebKit, the engine behind the Safari browser. Apple said a website could use it to learn a user's IP address even when Private Relay is turned on, according to The Hacker News. Researchers Talal Haj Bakry and Tommy Mysk reported that flaw, The Hacker News reported.&lt;/p&gt;
+&lt;p&gt;The third flaw, tracked as CVE-2026-114015, is a certificate checking error in BoringSSL, The Hacker News reported. Apple said an attacker in a privileged position on a network could use it to intercept traffic, according to The Hacker News. Apple said it addressed the error with improved certificate validation, The Hacker News reported. That fix was released across Apple's product line, including macOS, watchOS, tvOS, visionOS and Safari, according to The Hacker News.&lt;/p&gt;
+&lt;p&gt;Apple did not say that the WebKit or BoringSSL flaws had been exploited, SecurityWeek reported.&lt;/p&gt;
+&lt;p&gt;Users can install the update through Settings, then General, then Software Update. SecurityWeek reported that the patch for the backup flaw is included in iOS 27.3.1 and iPadOS 27.3.1. Advisories for older versions published the same day do not list that flaw and do not say whether those versions are affected, according to SecurityWeek.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="http://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"&gt;The Hacker News: Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"&gt;SecurityWeek: Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000001008/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/apple-patches-iphone-zero-day-targeted-attacks.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001008"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001008"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/apple-patches-iphone-zero-day-targeted-attacks.html" title="Apple patches iPhone flaw that may have been used in targeted attacks"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

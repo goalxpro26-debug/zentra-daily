@@ -40,4 +40,3 @@ In Kyiv, hundreds of people carrying traditional Christmas stars marched through
 
 - [AFP via Free Malaysia Today: Christmas truce between Russia and Ukraine comes to end](https://www.freemalaysiatoday.com/category/world/2026/12/26/christmas-truce-between-russia-and-ukraine-comes-to-end)
 - [Reuters via Geo News: US military says no major long-range attacks reported during Ukraine ceasefire](https://www.geo.tv/latest/696542-us-military-says-no-major-long-range-attacks-reported-during-ukraine-ceasefire)
-- [BBC: Christmas truce between Russia and Ukraine ends with no reports of major strikes](https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss)

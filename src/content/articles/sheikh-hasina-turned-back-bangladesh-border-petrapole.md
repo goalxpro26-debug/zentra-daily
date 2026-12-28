@@ -40,4 +40,3 @@ Hasina's son, Sajeeb Wazed, told Reuters his mother was unlikely to try again un
 
 - [Al Jazeera: Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile](https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile)
 - [The Hindu: Sheikh Hasina denied entry into Bangladesh as she attempts to return](https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece)
-- [BBC: Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh](https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss)

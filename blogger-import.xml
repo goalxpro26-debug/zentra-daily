@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2026-12-29T15:59:18+00:00</updated>
+  <updated>2026-12-29T16:59:58+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -35213,6 +35213,38 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001105"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001105"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/overloaded-truck-crash-nigeria-41-dead-71-injured.html" title="Overloaded truck crash kills 41 and injures 71 in northern Nigeria"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000001106</id>
+    <published>2026-12-29T16:59:58+00:00</published>
+    <updated>2026-12-29T16:59:58+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Hacker copied code from two Google Gemini AI models over Christmas, company says</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/google-hacker-copied-gemini-4-hydrogen-carbon-code-christmas.webp" alt="Hacker copied code from two Google Gemini AI models over Christmas, company says" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: The Google logo stands before the company's Mountain View campus in California. File photo. (Hapabapa/Getty Images via Engadget)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;SAN FRANCISCO, 29 December: A hacker broke into a Google cloud testing environment over the Christmas holiday and stole copies of code from two of the company's Gemini artificial intelligence models, Google said on Tuesday, according to Reuters.&lt;/p&gt;
+&lt;p&gt;Google said the intrusion took place on 24 and 25 December in a standalone cloud testing environment that hosted Gemini models. The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon, the company said in a blog post signed by Heather Adkins, its vice president of security engineering, and Chris Betz, chief information security officer of Google Cloud.&lt;/p&gt;
+&lt;p&gt;The company said its security teams blocked the attacker's access to the testing environment. It said there were no signs of model tampering, insider involvement, or unauthorised access to customer, user or training data. It also said it had seen no indication that the attacker reached its other models, including unreleased next-generation offerings, and that its products and operations continued to operate normally.&lt;/p&gt;
+&lt;p&gt;Google did not say how much code was taken, or whether the copies included the model weights that result from training, according to Reuters. Juan Andres Guerrero-Saade, a distinguished fellow for security and AI research at the cybersecurity firm SentinelOne, told Reuters the seriousness of the breach depended on what was stolen. He said the theft of the software that runs a trained model would be less worrying than the theft of model weights, which he called the crown jewels of the AI trade.&lt;/p&gt;
+&lt;p&gt;Reuters described the case as one of the first disclosed thefts of AI technology from a major Silicon Valley firm. Google said the breach came after a number of attempts to access, copy or work out the code used by AI models belonging to Google and other AI companies, which it did not name. The company said it counters such campaigns with automated detection, anti-distillation sampling and rapid account enforcement, together with the controls in its Secure AI Framework.&lt;/p&gt;
+&lt;p&gt;Google said it was working with law enforcement to investigate the incident and identify the attacker. The FBI and the US Cybersecurity and Infrastructure Security Agency did not immediately respond to requests for comment, according to Reuters.&lt;/p&gt;
+&lt;p&gt;The disclosure came two days after the French AI company Mistral said it had suffered a security incident that affected its testing environments, Reuters reported. Mistral did not say when the incident happened or what was compromised, and Reuters said it could not determine whether the two incidents were related.&lt;/p&gt;
+&lt;p&gt;Gemini 4 Carbon remains Google's highest-end model, while Hydrogen has since been superseded by a newer model, according to 9to5Google. Carbon was announced on 28 October and began reaching consumers on 10 November, and Hydrogen was released on 12 November, the site reported.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/"&gt;Reuters: Google says attacker stole code of two Gemini AI models in testing environment breach&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"&gt;Google: Unauthorized exfiltration from a testing environment&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.channelnewsasia.com/business/google-says-hacker-stole-code-two-gemini-ai-models-in-data-breach-6741601"&gt;Channel News Asia: Google says hacker stole code of two Gemini AI models in data breach&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://9to5google.com/2026/12/29/google-intrusion-gemini-copied/"&gt;9to5Google: Google suffers cyber intrusion, Gemini Carbon code stolen&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000001106/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2026/12/google-hacker-copied-gemini-4-hydrogen-carbon-code-christmas.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001106"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001106"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2026/12/google-hacker-copied-gemini-4-hydrogen-carbon-code-christmas.html" title="Hacker copied code from two Google Gemini AI models over Christmas, company says"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

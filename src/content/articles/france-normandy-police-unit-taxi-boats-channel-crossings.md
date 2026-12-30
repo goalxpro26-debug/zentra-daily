@@ -8,15 +8,13 @@ author: "Zentra Daily Newsroom"
 heroLabel: "Home Secretary Shabana Mahmood in London"
 heroTone: "linear-gradient(135deg,#1a2b4a,#3a5f8a)"
 heroImage: "/images/articles/france-normandy-police-unit-taxi-boats-channel-crossings.webp"
-sourceName: "BBC"
-sourceUrl: "https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss"
-sourceName2: "The Times"
-sourceUrl2: "https://www.thetimes.com/uk/politics/article/small-boat-channel-crossings-2026-drop-migrants-b7t8l0zl0"
+sourceName: "The Times"
+sourceUrl: "https://www.thetimes.com/uk/politics/article/small-boat-channel-crossings-2026-drop-migrants-b7t8l0zl0"
 ---
 
 *Photo: Home Secretary Shabana Mahmood in London on 8 September 2025. (James Whatling / Parsons Media for the Home Office via Wikimedia Commons, CC BY 4.0)*
 
-LONDON, 30 December: France will base a specialist police unit in Normandy to intercept small boats before they pick up people along remote stretches of coast, the UK Home Office said on Wednesday, according to the BBC and The Times.
+LONDON, 30 December: France will base a specialist police unit in Normandy to intercept small boats before they pick up people along remote stretches of coast, the UK Home Office said on Wednesday, according to The Times.
 
 The unit will target so-called taxi boats at sea, the Home Office said. Officials fear people-smuggling gangs could move operations west from Calais and Dunkirk, where most small boats have launched and the crossing to Britain is shortest, according to The Times.
 
@@ -42,5 +40,4 @@ Madeleine Sumption, director of the Migration Observatory at Oxford University, 
 
 ## Sources
 
-- [BBC](https://www.bbc.co.uk/news/articles/cky887z36686o?at_medium=RSS&at_campaign=rss)
 - [The Times](https://www.thetimes.com/uk/politics/article/small-boat-channel-crossings-2026-drop-migrants-b7t8l0zl0)

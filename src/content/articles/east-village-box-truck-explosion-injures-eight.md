@@ -24,7 +24,7 @@ The New York Post, citing police sources, reported that the owner of the truck w
 
 Images from the scene show the vehicle destroyed, debris strewn across the street and windows blown out in nearby buildings, the Post reported. Sims said there was a debris field from the explosion and several windows blown out in about five different buildings. Inspectors from the Department of Buildings were checking nearby buildings for structural damage, officials said.
 
-Police believe the owner of the U-Haul truck was living in the back and cooking a meal inside with a propane tank when something went wrong, according to sources cited by the Post. Law enforcement sources told CBS News the explosion appeared to be accidental, and an NYPD source said there was nothing suspicious about it.
+Police believe the owner of the U-Haul truck was living in the back and cooking a meal inside with a propane tank when something went wrong, according to sources cited by the Post.
 
 Sims said the cause of the explosion remains under investigation. He would not comment on whether it was suspicious, saying the NYPD bomb squad was investigating. Police and firefighters shut down a one-block area around the destroyed truck while the bomb squad went in, the Post reported.
 

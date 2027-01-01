@@ -4,7 +4,7 @@
   <id>tag:blogger.com,1999:blog-5791451479325314145</id>
   <title type="text">Zentra Daily</title>
   <subtitle type="text">World news, sports, entertainment, AI &amp; learning, clearly explained.</subtitle>
-  <updated>2027-01-01T10:58:41+00:00</updated>
+  <updated>2027-01-01T12:28:13+00:00</updated>
   <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
   <generator version="7.00" uri="http://www.blogger.com">Blogger</generator>
   <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default"/>
@@ -37269,6 +37269,37 @@
     <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001170"/>
     <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001170"/>
     <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2027/01/pakistan-soldiers-dead-balochistan-khyber-pakhtunkhwa-clashes.html" title="Pakistan reports 23 soldiers dead in Balochistan and Khyber Pakhtunkhwa clashes"/>
+    <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
+    <thr:total>0</thr:total>
+  </entry>
+  <entry>
+    <id>tag:blogger.com,1999:blog-5791451479325314145.post-7000000000000001171</id>
+    <published>2027-01-01T12:28:13+00:00</published>
+    <updated>2027-01-01T12:28:13+00:00</updated>
+    <category scheme="http://schemas.google.com/blogger/2008/kind" term="http://schemas.google.com/blogger/2008/kind#post"/>
+    <category scheme="http://www.blogger.com/atom/ns#" term="Technology &amp; AI"/>
+    <title type="text">Anthropic says Claude chat titles went to a fraud firm for two and a half years</title>
+    <content type="html">&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/goalxpro26-debug/zentra-daily/main/public/images/articles/anthropic-chat-titles-sift-privacy-audit.webp" alt="Anthropic says Claude chat titles went to a fraud firm for two and a half years" /&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Photo: The building at 500 Howard Street in San Francisco, now the headquarters of Anthropic, photographed in January 2020. (HaeB, CC BY-SA 4.0, via Wikimedia Commons)&lt;/em&gt;&lt;/p&gt;
+&lt;p&gt;SAN FRANCISCO, 1 January: Anthropic said it unintentionally sent the titles of Claude users' chats to Sift, an outside firm it uses to detect fake accounts and fraud, from June 2024 to December 2026. The company disclosed the sharing in a notice on its help centre this week.&lt;/p&gt;
+&lt;p&gt;The data sent to Sift included chat, project and artifact titles, Anthropic said. It also included page addresses that could contain parts of prompts, and in limited cases mobile location data from users who had granted the Claude app location access, according to the company notice and reporting on it.&lt;/p&gt;
+&lt;p&gt;Anthropic said full conversations were not shared. Chat titles can still quote a user's prompt word for word, reporting on the disclosure noted.&lt;/p&gt;
+&lt;p&gt;"Sift doesn't need all this data, and we shouldn't have sent it," Anthropic said in the notice. The company said it is fixing the issue for all users and that Sift is working with it to delete the relevant data from Sift's systems. Anthropic said it is still investigating and will update the notice if it finds further sharing.&lt;/p&gt;
+&lt;p&gt;The disclosure was the second privacy incident Anthropic reported in a week. The company earlier said a fraud prevention test in the Claude Desktop app, called Umber Finch, reached fewer than 10 percent of personal accounts using the app before it was switched off on Sunday. That test collected device details such as hardware serial numbers, security settings and VPN use, but did not read chats, Anthropic said.&lt;/p&gt;
+&lt;p&gt;Chief Technology Officer Rahul Patil apologised on Thursday in a post on the company's X account, Reuters reported. Patil said Anthropic had found mistakes while reviewing its user privacy practices and anti-fraud systems. He apologised for the handling of the incidents and for delays in informing users, according to Reuters.&lt;/p&gt;
+&lt;p&gt;Patil said Anthropic will audit its data collection practices and its vendor relationships and report the findings. The company will also publish a set of privacy principles, remove data collection it does not need, and increase staffing and spending on infrastructure to prevent similar problems, he said.&lt;/p&gt;
+&lt;p&gt;Anthropic told users of Claude on iOS and Android to update the app to version 1.260709 or later. It told web and desktop users to refresh open tabs and restart Claude Desktop.&lt;/p&gt;
+&lt;p&gt;The company has not said how many users were affected by the sharing with Sift.&lt;/p&gt;
+&lt;h2&gt;Sources&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider"&gt;Anthropic&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://www.reuters.com/business/anthropic-audit-data-practices-vendor-ties-after-privacy-incidents-2027-01-01/"&gt;Reuters&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</content>
+    <link rel="replies" type="application/atom+xml" href="https://zentradaily.blogspot.com/feeds/7000000000000001171/comments/default" title="Post Comments"/>
+    <link rel="replies" type="text/html" href="https://zentradaily.blogspot.com/2027/01/anthropic-chat-titles-sift-privacy-audit.html#comment-form" title="0 Comments"/>
+    <link rel="edit" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001171"/>
+    <link rel="self" type="application/atom+xml" href="https://www.blogger.com/feeds/5791451479325314145/posts/default/7000000000000001171"/>
+    <link rel="alternate" type="text/html" href="https://zentradaily.blogspot.com/2027/01/anthropic-chat-titles-sift-privacy-audit.html" title="Anthropic says Claude chat titles went to a fraud firm for two and a half years"/>
     <author><name>Zentra Daily Newsroom</name><email>noreply@blogger.com</email></author>
     <thr:total>0</thr:total>
   </entry>

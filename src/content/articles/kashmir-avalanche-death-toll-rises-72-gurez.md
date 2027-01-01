@@ -36,4 +36,3 @@ Officials said the death toll could change as rescue teams reach more villages. 
 
 - Al Jazeera: [Rescues continue as 72 die in two avalanches in Indian-administered Kashmir](https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir)
 - Onmanorama, with PTI inputs: [Gurez avalanche death toll rises to 72; Omar Abdullah orders probe into delay in mitigation works](https://www.onmanorama.com/news/india/2027/01/01/gurez-avalanche-death-toll-rises.html)
-- BBC: [Kashmir avalanches kill at least 72 people](https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss)

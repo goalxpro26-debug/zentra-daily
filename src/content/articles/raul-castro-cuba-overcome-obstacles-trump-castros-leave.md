@@ -36,4 +36,3 @@ Cuba enters 2027 after a year of shortages made worse by US trade and fuel restr
 
 - CNN: [Trump declines to rule out sending troops into Cuba](https://www.cnn.com/2026/12/31/politics/trump-troops-cuba-attack?cid=external-feeds_iluminar_meta)
 - Channels Television (AFP): [Castro Says Cuba Can 'Overcome All Obstacles' In First Message Since US Strike](https://www.channelstv.com/2027/01/01/castro-says-cuba-can-overcome-all-obstacles-in-first-message-since-us-strike/)
-- BBC: [Raul Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country](https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss)
